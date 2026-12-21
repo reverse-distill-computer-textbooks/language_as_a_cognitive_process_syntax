@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" role="img" aria-labelledby="title desc">
+<title id="title">Two trees for three tokens</title><desc id="desc">The same three symbols group as either (x x) x or x (x x).</desc>
+<rect width="640" height="215" rx="17" fill="#eef3f6"/>
+<text x="32" y="34" fill="#142b3c" font-family="sans-serif" font-size="20">Two trees, one token sequence</text>
+<g fill="none" stroke="#206c70" stroke-width="3"><path d="M156 75L110 114 69 162M110 114l36 48M156 75l61 88M466 75l-58 88M466 75l48 39-37 48m37-48 45 48"/></g>
+<g fill="#142b3c" font-family="sans-serif" font-size="18" text-anchor="middle"><text x="156" y="69">S</text><text x="466" y="69">S</text><text x="69" y="182">x</text><text x="146" y="182">x</text><text x="217" y="182">x</text><text x="408" y="182">x</text><text x="477" y="182">x</text><text x="559" y="182">x</text></g></svg>

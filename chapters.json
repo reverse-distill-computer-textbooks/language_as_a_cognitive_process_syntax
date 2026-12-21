@@ -1,0 +1,72 @@
+[
+  {
+    "file": "README.md",
+    "title": "Language as a Cognitive Process: Syntax",
+    "part": "Overview"
+  },
+  {
+    "file": "ch01.md",
+    "title": "01. Language as a process guided by knowledge",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch02.md",
+    "title": "02. Patterns, categories, and state machines",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch03.md",
+    "title": "03. Context-free structure and reusable parsing work",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch04.md",
+    "title": "04. Explaining alternations with transformations",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch05.md",
+    "title": "05. Parsing with networks that carry state",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch06.md",
+    "title": "06. Grammatical choices, features, and functions",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch07.md",
+    "title": "07. Comparing working parser designs",
+    "part": "Chapters"
+  },
+  {
+    "file": "chA.md",
+    "title": "Appendix A. A notation for procedural models",
+    "part": "Appendices"
+  },
+  {
+    "file": "chB.md",
+    "title": "Appendix B. A practical map of English syntax",
+    "part": "Appendices"
+  },
+  {
+    "file": "chC.md",
+    "title": "Appendix C. Revisions to transformation-based accounts",
+    "part": "Appendices"
+  },
+  {
+    "file": "chD.md",
+    "title": "Appendix D. From a network notation to an English fragment",
+    "part": "Appendices"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable examples",
+    "part": "Companion"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Edition and sources",
+    "part": "Companion"
+  }
+]
